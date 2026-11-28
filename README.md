@@ -41,7 +41,7 @@ All examples are built around the same **streaming-platform project** as the pre
 | 2 | `Part_10_2_Data_Processing_Pipelines` | **Building your first stream pipelines** | Sources (`of`, `stream`, `generate`, `iterate`), lazy pipelines, `count`, `min`, `findFirst`, `anyMatch`, `forEach`, `reduce`, `collect`, `filter`, `distinct`, `limit`, `map`, `flatMap`, `sorted`, `peek` | ✅ |
 | 3 | `Part_10_3_Data_Processing_Pipelines` | **Number crunching with primitive streams** | `IntStream`, `LongStream`, `DoubleStream`, `range`, `rangeClosed`, `mapToInt`, `mapToObj`, `boxed`, `OptionalDouble`, `sum`, `average`, `summaryStatistics` | ✅ |
 | 4 | `Part_10_4_Data_Processing_Pipelines` | **Shaping stream results with collectors** | `joining`, `toMap`, `groupingBy`, `partitioningBy`, `counting`, `mapping`, `teeing`, `TreeMap`, records | ✅ |
-| 5 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
+| 5 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | ✅ |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
 
